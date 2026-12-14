@@ -1,8 +1,9 @@
 import os
 
+# Polish pass: the update percentage makes the excuse feel documented.
 LINE = (
-    "I overslept because my dream had a loading screen "
-    "and I refused to wake up mid-update."
+    "I overslept because my dream was stuck at 99% on a loading "
+    "screen, and nobody wakes up mid-update."
 )
 
 
